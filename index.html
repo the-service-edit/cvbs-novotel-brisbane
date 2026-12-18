@@ -346,7 +346,7 @@ function paint() {
 
 function rec(k) {
   const s = state[k], now = new Date().toISOString();
-  return { id: "nq1-" + k, project: CFG.project, kind: "approval", page: k, pageTitle: ITEMS[k],
+  return { id: CFG.project + "-" + k, project: CFG.project, kind: "approval", page: k, pageTitle: ITEMS[k],
     author: $("#who").value.trim() || "Claire Morin-Bay", text: s.text || "", verdict: s.verdict,
     status: s.verdict, created: s.created || now, updated: now, deleted: false };
 }
