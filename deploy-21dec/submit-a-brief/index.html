@@ -1,0 +1,1376 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Start your brief | CVBS</title>
+<link rel="canonical" href="https://www.conferencevenues.com.au/submit-a-brief/">
+<meta name="description" content="Tell CVBS what you need and we'll source, negotiate and shortlist the right venues, free to you, within 48 hours.">
+<meta property="og:image" content="https://www.conferencevenues.com.au/assets/img/venue-hero-1000.jpg?v=202609051700">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#3BC9D9;--teal-deep:#32D9F3;--teal-btn:#32D9F3;--teal-btn-hover:#1FC4E0;--teal-ink:#0A2C52;--navy:#0A2C52;--navy-deep:#061E3B;
+    --stone:#EEF6F7;--stone-deep:#DFEFF1;--white:#fff;
+    --text:#0D1F2D;--muted:#666C73;--line:#D6E7E9;--field-line:#C9DEE1;
+    --container:1400px;--gutter:clamp(1.5rem,5vw,5rem);--r-btn:12px;--r-card:14px;
+    --ease:cubic-bezier(.16,.84,.44,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--text);background:var(--stone);-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{width:100%;max-width:var(--container);margin:0 auto;padding-inline:var(--gutter)}
+
+  /* nav */
+  .site-nav{position:fixed;top:0;left:0;width:100%;z-index:50;padding-block:1.1rem;background:rgba(238,246,247,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 1px 0 var(--line)}
+  .site-nav__inner{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+  .logo{height:32px;width:auto;display:block}
+  .site-nav__links{display:flex;align-items:center;gap:1.9rem}
+  .site-nav__links a{color:var(--text);text-decoration:none;font-size:.84rem;transition:color .3s var(--ease)}
+  .site-nav__links a:hover{color:var(--teal-ink)}
+  .nav-cta{background:var(--teal-btn);color:var(--navy)!important;border:1px solid transparent;font-weight:600;font-size:.9rem;padding:.7rem 1.25rem;border-radius:var(--r-btn);box-shadow:0 12px 30px -16px rgba(10,44,82,.5);transition:transform .35s var(--ease),background .35s var(--ease),box-shadow .35s var(--ease)}
+  .nav-cta:hover{background:#1f8b97;color:#fff!important;transform:translateY(-3px)}
+  .nav-toggle{display:none;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;padding:0;background:none;border:none;cursor:pointer}
+  .nav-toggle span{display:block;height:2px;width:24px;border-radius:2px;background:var(--text);transition:transform .35s var(--ease),opacity .25s}
+  .mobile-menu{position:fixed;inset:0;z-index:65;background:var(--navy);display:flex;align-items:center;justify-content:center;overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .4s var(--ease),visibility .4s}
+  .mobile-menu.open{opacity:1;visibility:visible}
+  .mobile-menu__links{display:flex;flex-direction:column;gap:1.3rem;text-align:center;padding:3rem 2rem}
+  .mobile-menu__links a{color:rgba(244,241,234,.9);text-decoration:none;font-size:1.5rem;font-weight:500}
+  .mobile-menu__cta{margin-top:1rem;align-self:center;background:var(--teal-btn);color:var(--navy)!important;padding:.9rem 2rem;border-radius:var(--r-btn);font-weight:600}
+  body.menu-open{overflow:hidden}
+
+  /* header */
+  .head{padding:clamp(7rem,16vh,10rem) 0 clamp(2rem,5vh,3rem)}
+  .eyebrow{display:inline-flex;align-items:center;gap:.85rem;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--muted)}
+  .eyebrow::before{content:none} /* 2 Oct 2026: Mel removed the teal rule beside eyebrow labels */
+  .head h1{font-size:clamp(2.4rem,5.5vw,4rem);font-weight:700;letter-spacing:-.03em;line-height:1.05;margin-top:1.1rem}
+  .head p{margin-top:1.1rem;color:var(--muted);font-size:1.1rem;line-height:1.6;font-weight:300;max-width:52ch}
+  .head p b{color:var(--text);font-weight:500}
+
+  /* layout: form + aside */
+  .grid{display:grid;grid-template-columns:1fr 340px;gap:clamp(1.5rem,3vw,3rem);align-items:start;padding-bottom:clamp(4rem,8vh,7rem)}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:var(--r-card);padding:clamp(1.6rem,3vw,2.6rem);box-shadow:0 30px 60px -40px rgba(13,34,51,.4)}
+
+  /* progress */
+  .steps{display:flex;gap:.6rem;margin-bottom:2rem;align-items:stretch}
+  .steps button{flex:1;position:relative;background:none;border:none;cursor:pointer;text-align:center;padding:0;font-family:inherit}
+  .steps .bar{position:absolute;inset:0;border-radius:9px;background:var(--stone-deep);overflow:hidden;z-index:0;transition:box-shadow .4s var(--ease)}
+  .steps .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal) 0%,var(--teal-deep) 100%);transition:width .5s var(--ease)}
+  .step__n{position:relative;z-index:1;display:block;padding:.7rem .55rem;font-size:clamp(.62rem,2.6vw,.72rem);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;transition:color .4s var(--ease)}
+  .steps.s1 .step:nth-child(1) .bar i{width:100%}
+  .steps.s2 .step:nth-child(1) .bar i,.steps.s2 .step:nth-child(2) .bar i{width:100%}
+  .steps.s3 .bar i{width:100%}
+  .steps.s1 .step:nth-child(1) .step__n,
+  .steps.s2 .step:nth-child(1) .step__n,.steps.s2 .step:nth-child(2) .step__n,
+  .steps.s3 .step__n{color:var(--white)}
+  .steps .step.active .bar{box-shadow:0 7px 20px -6px rgba(50,217,243,.6)}
+  .steps .step.active .step__n{color:var(--white)}
+
+  /* steps panels */
+  .panel{display:none}
+  .panel.active{display:block;animation:fade .4s var(--ease)}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .panel h2{font-size:1.5rem;font-weight:600;letter-spacing:-.02em;margin-bottom:.4rem}
+  .panel .sub{color:var(--muted);font-size:.95rem;margin-bottom:1.6rem;font-weight:300}
+
+  .field{margin-bottom:1.3rem}
+  .field>label{display:block;font-size:.8rem;font-weight:600;letter-spacing:.01em;margin-bottom:.55rem}
+  .field .hint{color:var(--muted);font-weight:400}
+  .req{color:var(--teal-ink)}
+  .field input[type=text],.field input[type=email],.field input[type=tel],.field input[type=date],.field input[type=number],.field select,.field textarea{
+    width:100%;background:var(--stone);border:1px solid var(--field-line);border-radius:10px;padding:.8rem .9rem;color:var(--text);font-family:inherit;font-size:.95rem;transition:border-color .25s var(--ease),background .25s var(--ease)}
+  .field select{appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%236E747B' d='M6 8 0 0h12z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;padding-right:2.2rem}
+  .field textarea{min-height:110px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--teal);background:var(--white)}
+  .field input::placeholder,.field textarea::placeholder{color:#A9A89F}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .date-col{min-width:0}
+  .field .date-lbl{display:block;font-size:.75rem;font-weight:600;color:var(--muted);margin-bottom:.35rem}
+  /* 19 Oct 2026: iPhone Safari ignores width:100% on date inputs (they spill past the card),
+     makes them taller than the other fields and centres the date. Hold them to the column
+     everywhere, and reset Safari's native styling on iOS only. */
+  .field input[type=date]{display:block;min-width:0;max-width:100%;box-sizing:border-box}
+  @supports (-webkit-touch-callout:none){
+    .field input[type=date]{-webkit-appearance:none;appearance:none}
+    .field input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0;min-height:1.2em}
+  }
+  .field.invalid input,.field.invalid select{border-color:#d9534f;background:#fdf3f2}
+  .err{display:none;color:#c0392b;font-size:.78rem;margin-top:.4rem}
+  .field.invalid .err{display:block}
+
+  /* chip checkboxes */
+  .chips{display:flex;flex-wrap:wrap;gap:.6rem}
+  .chip{position:relative}
+  .chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
+  .chip span{display:inline-flex;align-items:center;gap:.45rem;padding:.8rem 1rem;border:1px solid var(--field-line);border-radius:10px;font-size:.9rem;cursor:pointer;transition:all .25s var(--ease);background:var(--stone)}
+  .chip input:checked+span{border-color:var(--teal);background:rgba(59,201,217,.12);color:var(--text);font-weight:500}
+  .chip input:focus-visible+span{outline:2px solid var(--teal);outline-offset:2px}
+
+  /* toggle checkbox row */
+  .check{display:flex;align-items:center;gap:.6rem;cursor:pointer;font-size:.92rem;color:var(--text);margin-top:.4rem}
+  .check input{width:18px;height:18px;accent-color:var(--teal-ink);cursor:pointer}
+
+  /* nav buttons */
+  .actions{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:2rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+  .btn{font-size:.95rem;font-weight:500;border-radius:var(--r-btn);cursor:pointer;border:none;padding:.95rem 1.7rem;text-decoration:none;display:inline-flex;align-items:center;gap:.6rem;font-family:inherit;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s var(--ease),border-color .35s var(--ease),color .35s var(--ease)}
+  .btn svg{width:16px;height:16px}
+  .btn--navy{background:var(--navy);color:var(--white);box-shadow:0 10px 30px -14px rgba(13,34,51,.55)}
+  .btn--navy:hover{transform:translateY(-3px);box-shadow:0 18px 40px -16px rgba(13,34,51,.55)}
+  .btn--ghost{background:transparent;color:var(--navy);border:1px solid rgba(13,34,51,.28)}
+  .btn--ghost:hover{transform:translateY(-3px);border-color:var(--teal);background:rgba(59,201,217,.08)}
+  .btn[disabled]{opacity:.55;cursor:default;transform:none}
+  .btn--hidden{visibility:hidden}
+
+  /* aside */
+  .aside{position:sticky;top:90px;display:flex;flex-direction:column;gap:1.2rem}
+  .aside__card{background:var(--navy);color:#fff;border-radius:var(--r-card);padding:1.6rem}
+  .aside__card h3{font-size:1.15rem;font-weight:600;margin-bottom:1rem}
+  .aside__list{list-style:none;display:flex;flex-direction:column;gap:.9rem}
+  .aside__list li{display:flex;gap:.7rem;font-size:.9rem;line-height:1.45;color:#fff;font-weight:300}
+  .aside__list svg{width:18px;height:18px;flex:none;color:var(--teal);margin-top:.1rem}
+  .aside__note{font-size:.82rem;color:var(--muted);line-height:1.55;font-weight:300;padding:0 .2rem}
+
+  /* success */
+  .success{display:none;text-align:center;padding:clamp(2rem,5vw,3.5rem)}
+  .success.show{display:block;animation:fade .5s var(--ease)}
+  .success__ico{width:64px;height:64px;border-radius:50%;background:rgba(59,201,217,.15);display:flex;align-items:center;justify-content:center;margin:0 auto 1.4rem}
+  .success__ico svg{width:30px;height:30px;color:var(--teal-ink)}
+  .success h2{font-size:1.8rem;font-weight:700;letter-spacing:-.02em;margin-bottom:.7rem}
+  .success p{color:var(--muted);font-size:1.02rem;line-height:1.6;font-weight:300;max-width:42ch;margin:0 auto 1.6rem}
+  .draft-note,.privacy-note{color:var(--muted);font-size:.79rem;line-height:1.55}
+  .draft-note{margin:-.7rem 0 1.5rem}
+  .privacy-note{margin-top:1.1rem}
+    /* One quiet line above the CTA confirming the only field whose mistake
+       loses the lead. Replaced the full "Before you send it" replay of every
+       answer, 8 Sep 2026. Styles live HERE, inline: this page does not load
+       site.css, which is why the old block rendered unstyled. */
+    .send-to{margin:1.5rem 0 1.1rem;padding:.15rem 0 .15rem .9rem;border-left:3px solid var(--teal-btn);font-size:.95rem;line-height:1.5;color:#4A5560}
+    .send-to strong{color:#0A2C52;font-weight:600;overflow-wrap:anywhere}
+  .privacy-note a{color:var(--navy);font-weight:600}
+  .form-error{background:#fff2f1;border:1px solid #e4a09b;border-radius:10px;color:#8b2923;font-size:.88rem;line-height:1.55;margin-top:1.2rem;padding:.9rem 1rem}
+  .form-error a{font-weight:700}
+
+
+  /* footer: 19 Oct 2026, the sitewide site-footer from index.html. This page does not load site.css, so the rules it needs are copied here. */
+  .site-footer{background:#061E3B;color:rgba(234,241,244,.7);font-size:17.2px;line-height:1.6;padding-block:clamp(3.5rem,6vw,5rem) 2rem;border-top:1px solid rgba(255,255,255,.08)}
+  .site-footer h4{line-height:1.12}
+  .site-footer a{color:inherit;text-decoration:none}
+  .site-footer a:hover{color:var(--teal)}
+  .site-footer img{height:36px;width:auto;margin-bottom:1.2rem}
+  .site-footer h4{color:#fff;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin:0 0 1.1rem;font-weight:600}
+  .site-footer ul{list-style:none;display:grid;gap:.7rem;margin:0;padding:0}
+  .site-footer .fnote{max-width:34ch;font-size:.92rem;line-height:1.6}
+  .site-footer :focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+  .footer-grid{display:grid;gap:2.5rem}
+  @media(min-width:760px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+  .footer-contact{display:grid;gap:.6rem;font-size:.92rem}
+  .footer-contact a{color:#EAF1F4;font-weight:500;display:inline-flex;align-items:center;gap:.55rem}
+  .footer-contact a svg{width:18px;height:18px;flex:none;color:var(--teal)}
+  .footer-bottom{margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.82rem}
+  .footer-legal{display:flex;gap:1.1rem}
+  .footer-legal a{opacity:.85}
+  .footer-legal a:hover{opacity:1;text-decoration:underline}
+  .footer-credit a{color:var(--teal);font-weight:500}
+  .footer-credit a:hover{text-decoration:underline}
+  .footer-sub{display:grid;grid-template-columns:1fr minmax(0,30rem);gap:clamp(1.4rem,4vw,3.5rem);align-items:center;padding-bottom:clamp(2.2rem,4vw,3rem);margin-bottom:clamp(2.2rem,4vw,3rem);border-bottom:1px solid rgba(255,255,255,.14)}
+  .footer-sub .eyebrow{color:var(--teal)}
+  .footer-sub__title{color:#fff;font-size:clamp(1.2rem,2vw,1.5rem);line-height:1.2;letter-spacing:-.01em;margin:.45rem 0 .4rem}
+  .footer-sub__lead{font-size:.92rem;line-height:1.55;max-width:58ch;color:rgba(234,241,244,.7);margin:0}
+  .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .sub-row{display:flex;gap:.6rem}
+  .sub-form input[type=email]{flex:1;min-width:0;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#fff;border-radius:10px;padding:.9rem 1rem;font:inherit;font-size:1rem;width:auto}
+  .sub-form input[type=email]:focus{outline:none;border-color:var(--teal);background:rgba(255,255,255,.1)}
+  .sub-form input[type=email]::placeholder{color:rgba(255,255,255,.5)}
+  .sub-form .btn{white-space:nowrap;width:auto}
+  .sub-fine{color:rgba(255,255,255,.5);font-size:.78rem;margin-top:.6rem}
+  .sub-ok{color:var(--teal);font-weight:600;font-size:1rem;margin-top:.4rem}
+  .btn--teal{background:var(--teal-btn);color:var(--navy);box-shadow:0 12px 30px -16px rgba(10,44,82,.5)}
+  .btn--teal:hover{transform:translateY(-3px);background:var(--teal-btn-hover);color:var(--navy)}
+  @media(max-width:760px){.footer-sub{grid-template-columns:1fr}.sub-row{flex-direction:column}.sub-form .btn{width:100%}}
+  @media print{.footer-sub{display:none!important}}
+  .site-footer .footer-sub .eyebrow{font-weight:600}
+  .site-footer .footer-sub__title{font-weight:600}
+  .site-footer .sub-form .btn{font-size:15.52px;font-weight:600;color:#0A2C52}
+  /* old .footer rules below are now unused */
+  .footer{background:var(--navy-deep);color:rgba(244,241,234,.7);padding-block:clamp(3.5rem,7vh,5rem) 2rem}
+  .footer__top{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:clamp(1.5rem,3vw,3rem)}
+  .footer__brand img{height:42px;width:auto}
+  .footer__brand p{margin-top:1.1rem;font-size:.92rem;line-height:1.6;font-weight:300;max-width:34ch}
+  .footer__col h5{color:var(--white);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:1.1rem;font-weight:500}
+  .footer__col a{display:block;color:rgba(244,241,234,.7);text-decoration:none;font-size:.92rem;margin-bottom:.7rem;font-weight:300;transition:color .3s var(--ease)}
+  .footer__col a:hover{color:var(--teal)}
+  .footer__base{margin-top:clamp(2.5rem,5vh,3.5rem);padding-top:1.6rem;border-top:1px solid rgba(244,241,234,.14);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.8rem}
+
+  @media (max-width:980px){.grid{grid-template-columns:1fr}.footer__top{grid-template-columns:1fr 1fr}.aside{position:static;flex-direction:row;flex-wrap:wrap}.aside__card{flex:1;min-width:260px}.aside__note{flex-basis:100%}}
+  @media (max-width:680px){
+    .site-nav__links{display:none}.nav-toggle{display:flex}
+    .footer__top{grid-template-columns:1fr}
+    .row{grid-template-columns:1fr}
+    .actions{flex-direction:column-reverse}.btn{width:100%;justify-content:center}.btn--hidden{display:none}
+    .aside{flex-direction:column}
+  }
+</style>
+<script type="application/ld+json" id="cvbs-entity">{"@context":"https://schema.org","@graph":[{"@type":["Organization","ProfessionalService"],"@id":"https://www.conferencevenues.com.au/#organization","name":"Conference Venues and Booking Services","alternateName":["CVBS","Conference Venues & Booking Services"],"url":"https://www.conferencevenues.com.au/","logo":{"@type":"ImageObject","@id":"https://www.conferencevenues.com.au/#logo","url":"https://www.conferencevenues.com.au/assets/img/logo.png","width":180,"height":152},"image":{"@id":"https://www.conferencevenues.com.au/#logo"},"description":"Conference Venues and Booking Services (CVBS) is an independent venue finding service that has sourced conference venues, event spaces and group accommodation since 1989, across Australia and internationally, for organisations based in Australia and overseas. The service is free to the organiser, because the venue pays the commission from its existing budget at the same rate whether a booking comes through an agent or direct.","slogan":"Worldwide Venue Finding Solutions","foundingDate":"1989","sameAs":["https://www.facebook.com/profile.php?id=100064010559356","https://www.instagram.com/cvbsaustralia/"],"address":{"@type":"PostalAddress","streetAddress":"43A Flinders Road","addressLocality":"Cronulla","addressRegion":"NSW","postalCode":"2230","addressCountry":"AU"},"telephone":"+61414784999","email":"karen@conferencevenues.com.au","openingHours":"Mo-Fr 08:30-17:30","priceRange":"Free to the organiser","areaServed":["Australia","New South Wales","Victoria","Queensland","Western Australia","South Australia","Australian Capital Territory","Tasmania","Northern Territory","New Zealand","Fiji","Singapore","Indonesia","United Arab Emirates","France","Spain","United States","Worldwide"],"knowsAbout":["Conference venue sourcing","Conference venues Australia","Venue finding service","Venue procurement","Group accommodation","Hotel rate negotiation","Day delegate rates","Corporate events","Conference room capacity and layout","Meeting venues","Corporate retreats","Incentive travel","Business events","Site inspections","Venue contract negotiation"],"employee":[{"@id":"https://www.conferencevenues.com.au/#karen-jepson"},{"@id":"https://www.conferencevenues.com.au/#anthony-jepson"},{"@id":"https://www.conferencevenues.com.au/#chantelle-pourhag"},{"@id":"https://www.conferencevenues.com.au/#rychelle-fowler"}],"makesOffer":{"@type":"Offer","price":"0","priceCurrency":"AUD","description":"Free to the organiser. CVBS is paid a commission by the venue from its existing budget, at the same rate whether the booking is made through an agent or direct, so using CVBS does not increase the rate.","itemOffered":{"@id":"https://www.conferencevenues.com.au/#service"}},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+61414784999","email":"karen@conferencevenues.com.au","areaServed":["Australia","New South Wales","Victoria","Queensland","Western Australia","South Australia","Australian Capital Territory","Tasmania","Northern Territory","New Zealand","Fiji","Singapore","Indonesia","United Arab Emirates","France","Spain","United States","Worldwide"],"availableLanguage":"en-AU"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Venue sourcing services","itemListElement":[{"@type":"Offer","price":"0","priceCurrency":"AUD","itemOffered":{"@type":"Service","name":"Conference venue finding","description":"Sourcing, comparing and negotiating conference and meeting venues on behalf of the organiser.","url":"https://www.conferencevenues.com.au/conference-venue-finding/"}},{"@type":"Offer","price":"0","priceCurrency":"AUD","itemOffered":{"@type":"Service","name":"Group accommodation","description":"Sourcing and negotiating delegate room blocks and group stays.","url":"https://www.conferencevenues.com.au/group-accommodation/"}},{"@type":"Offer","price":"0","priceCurrency":"AUD","itemOffered":{"@type":"Service","name":"Product launches and events","description":"Sourcing event spaces for launches, functions and celebrations.","url":"https://www.conferencevenues.com.au/events/"}},{"@type":"Offer","price":"0","priceCurrency":"AUD","itemOffered":{"@type":"Service","name":"Corporate accommodation","description":"Negotiated corporate rates and ongoing accommodation programs.","url":"https://www.conferencevenues.com.au/corporate-accommodation/"}}]}},{"@type":"WebSite","@id":"https://www.conferencevenues.com.au/#website","url":"https://www.conferencevenues.com.au/","name":"Conference Venues and Booking Services","alternateName":"CVBS","inLanguage":"en-AU","publisher":{"@id":"https://www.conferencevenues.com.au/#organization"}},{"@type":"Service","@id":"https://www.conferencevenues.com.au/#service","name":"Conference venue sourcing","serviceType":"Venue finding and venue sourcing","description":"Conference Venues and Booking Services (CVBS) is an independent venue finding service that has sourced conference venues, event spaces and group accommodation since 1989, across Australia and internationally, for organisations based in Australia and overseas. The service is free to the organiser, because the venue pays the commission from its existing budget at the same rate whether a booking comes through an agent or direct.","provider":{"@id":"https://www.conferencevenues.com.au/#organization"},"areaServed":["Australia","New South Wales","Victoria","Queensland","Western Australia","South Australia","Australian Capital Territory","Tasmania","Northern Territory","New Zealand","Fiji","Singapore","Indonesia","United Arab Emirates","France","Spain","United States","Worldwide"],"audience":{"@type":"BusinessAudience","audienceType":"Event organisers, executive assistants, associations, government and corporate event teams"},"offers":{"@type":"Offer","price":"0","priceCurrency":"AUD","description":"Free to the organiser. CVBS is paid a commission by the venue from its existing budget, at the same rate whether the booking is made through an agent or direct, so using CVBS does not increase the rate."}},{"@type":"WebPage","@id":"https://www.conferencevenues.com.au/submit-a-brief/#webpage","url":"https://www.conferencevenues.com.au/submit-a-brief/","name":"Start your brief | CVBS","description":"Tell CVBS what you need and we'll source, negotiate and shortlist the right venues, free to you, within 48 hours.","isPartOf":{"@id":"https://www.conferencevenues.com.au/#website"},"about":{"@id":"https://www.conferencevenues.com.au/#organization"},"publisher":{"@id":"https://www.conferencevenues.com.au/#organization"},"inLanguage":"en-AU"},{"@type":"Person","@id":"https://www.conferencevenues.com.au/#karen-jepson","name":"Karen Jepson","jobTitle":"Director","email":"karen@conferencevenues.com.au","telephone":"+61414784999","sameAs":["https://www.linkedin.com/in/karen-jepson-b22b2117/"],"worksFor":{"@id":"https://www.conferencevenues.com.au/#organization"}},{"@type":"Person","@id":"https://www.conferencevenues.com.au/#anthony-jepson","name":"Anthony Jepson","jobTitle":"Director","email":"aj@conferencevenues.com.au","telephone":"+61402033861","worksFor":{"@id":"https://www.conferencevenues.com.au/#organization"}},{"@type":"Person","@id":"https://www.conferencevenues.com.au/#chantelle-pourhag","name":"Chantelle Pourhag","jobTitle":"Business Development Director","worksFor":{"@id":"https://www.conferencevenues.com.au/#organization"}},{"@type":"Person","@id":"https://www.conferencevenues.com.au/#rychelle-fowler","name":"Rychelle Fowler","jobTitle":"Business Development Executive","worksFor":{"@id":"https://www.conferencevenues.com.au/#organization"}}]}</script>
+<meta name="google-site-verification" content="Vm6orMMeh9jO4tKGIGmILFZ7KlX6l-AEXhP1k0bRyDU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XQGHVF4162"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-XQGHVF4162");</script>
+</head>
+<body>
+
+<nav class="site-nav" id="nav">
+  <div class="wrap site-nav__inner">
+    <a href="/" aria-label="CVBS home"><img class="logo" src="/assets/img/logo.png" alt="CVBS" width="165" height="140"></a>
+    <div class="site-nav__links">
+      <a href="/how-it-works/">How it works</a>
+      <a href="/services/">Services</a>
+      <a href="/destinations/">Destinations</a>
+      <a href="/about/">About</a>
+      <a href="/client-stories/">Client stories</a>
+      <a href="/offers/">Offers</a>
+      <a href="/contact-us/">Contact</a>
+      <a href="/submit-a-brief/" class="nav-cta">Get My Shortlist</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true"><div class="mobile-menu__links">
+  <a href="/how-it-works/">How it works</a><a href="/services/">Services</a><a href="/destinations/">Destinations</a>
+  <a href="/about/">About</a><a href="/client-stories/">Client stories</a><a href="/offers/">Offers</a><a href="/contact-us/">Contact</a>
+  <a href="/submit-a-brief/" class="mobile-menu__cta">Get My Shortlist</a>
+</div></div>
+
+<header class="head">
+  <div class="wrap">
+    <div class="eyebrow">Your brief</div>
+    <h1>Tell us what you need.</h1>
+    <p>Share a few details and we'll start sourcing. We research, negotiate and shortlist venues across Australia and worldwide, <b>free to you</b>, with a costed shortlist within 48 hours.</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="grid">
+    <div class="card">
+      <!-- progress -->
+      <div class="steps s1" id="steps">
+        <button type="button" class="step active" data-step="0"><span class="step__n">1. Your event</span><span class="bar"><i></i></span></button>
+        <button type="button" class="step" data-step="1"><span class="step__n">2. Venue needs</span><span class="bar"><i></i></span></button>
+        <button type="button" class="step" data-step="2"><span class="step__n">3. Your details</span><span class="bar"><i></i></span></button>
+      </div>
+
+      <form id="briefForm" method="post" action="#brief-needs-javascript" novalidate>
+        <noscript><div class="form-error" role="alert">This form needs JavaScript to send. Nothing you type here will be sent without it. Please email <a href="mailto:karen@conferencevenues.com.au">karen@conferencevenues.com.au</a> or call <a href="tel:0414784999">0414 784 999</a> and we will take your brief directly.</div></noscript>
+        <!-- The brief posts to the CVBS brief store, an Apps Script web app that
+             records it and emails the team a branded PDF. Setup is in
+             brief-store/README.md. This page carries no secrets: the endpoint is
+             public by design and the key below only keeps drive by bots out. -->
+<input type="hidden" name="Offer" id="offerField">
+<input type="hidden" name="Venue" id="venueField">
+<div id="offerBanner" hidden style="gap:.65rem;align-items:flex-start;background:rgba(59,201,217,.12);border:1px solid #3BC9D9;border-radius:12px;padding:.9rem 1.1rem;margin-bottom:1.5rem;font-size:.95rem;color:#0D2233;line-height:1.45">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A2C52" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:1px"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg>
+  <span><span id="offerPre">You are enquiring about the </span><strong id="offerName"></strong><span id="offerPost"> offer. We will include this with your brief.</span><span id="offerFilled"></span></span>
+</div>
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+        <!-- STEP 1 -->
+        <section class="panel active" data-panel="0">
+          <h2>Your event</h2>
+          <p class="sub">Just the essentials, so we can start looking.</p>
+          <p class="draft-note">Your progress is kept in this browser tab until you submit the brief or close the tab.</p>
+
+          <div class="field" id="f-location">
+            <label for="location">Preferred location <span class="req">*</span></label>
+            <select id="location" name="Preferred location" required>
+              <option value="">Select a location...</option>
+              <option>Sydney, NSW</option><option>Melbourne, VIC</option><option>Brisbane, QLD</option><option>Gold Coast, QLD</option>
+              <option>Canberra, ACT</option><option>Perth, WA</option><option>Adelaide, SA</option><option>Hobart, TAS</option>
+              <option>Darwin, NT</option><option>Cairns, QLD</option><option>Whitsundays, QLD</option><option>Sunshine Coast, QLD</option><option>Byron Bay, NSW</option>
+              <option>Hunter Valley, NSW</option><option>Blue Mountains, NSW</option><option>Yarra Valley, VIC</option>
+              <option>Mornington Peninsula, VIC</option><option>International</option>
+              <option>Flexible / open to suggestions</option><option value="Other">Other (specify)</option>
+            </select>
+            <div class="err">Please choose a location.</div>
+          </div>
+          <div class="field" id="f-location-other" style="display:none">
+            <label for="locationOther" id="locationOtherLabel">Please specify location</label>
+            <input type="text" id="locationOther" name="Location detail" placeholder="e.g. Darwin, NT or Regional Victoria">
+            <div class="err">Please tell us which location you have in mind.</div>
+          </div>
+
+          <div class="field" id="f-radius" style="display:none">
+            <label id="radiusLabel">How far from <span id="radiusOrigin">the city</span> can the venue be? <span class="req">*</span></label>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="Travel radius" value="In the city itself"><span>In the city itself</span></label>
+              <label class="chip"><input type="radio" name="Travel radius" value="Within about an hour"><span>Within about an hour</span></label>
+              <label class="chip"><input type="radio" name="Travel radius" value="Within 2 to 3 hours drive"><span>Within 2 to 3 hours drive</span></label>
+              <label class="chip"><input type="radio" name="Travel radius" value="Further is fine"><span>Further is fine</span></label>
+            </div>
+            <p class="privacy-note" style="margin:.65rem 0 0">An hour or two out of the city usually buys more room in the budget. Tell us the limit and we will work inside it.</p>
+            <div class="err">Please tell us how far out you can go.</div>
+          </div>
+
+          <div class="field" id="f-delegates">
+            <label for="delegates">Number of delegates <span class="req">*</span> <span class="hint">An estimate is fine</span></label>
+            <input type="text" id="delegates" name="Delegates" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="e.g. 120" required>
+            <div class="err">Please tell us roughly how many people.</div>
+          </div>
+
+          <div class="field" id="f-dates">
+            <label>Event dates</label>
+            <div class="row">
+              <div class="date-col"><label class="date-lbl" for="startDate">Start</label><input type="date" name="Start date" id="startDate"></div>
+              <div class="date-col"><label class="date-lbl" for="endDate">End</label><input type="date" name="End date" id="endDate"></div>
+            </div>
+            <label class="check"><input type="checkbox" name="Flexible dates" value="Yes" id="flexDates"> Dates are flexible / not yet confirmed</label>
+            <div class="err">The end date must be on or after the start date.</div>
+          </div>
+
+          <div class="row">
+            <div class="field" id="f-first"><label for="first">First name <span class="req">*</span></label><input type="text" id="first" name="First name" placeholder="Jane" required autocomplete="given-name" maxlength="60"><div class="err">Required.</div></div>
+            <div class="field" id="f-email"><label for="email">Work email <span class="req">*</span></label><input type="email" id="email" name="Email" placeholder="jane.smith@company.com.au" required autocomplete="email" maxlength="120"><div class="err">Please enter a valid email.</div></div>
+          </div>
+
+          <div class="actions">
+            <span></span>
+            <button type="button" class="btn btn--navy" data-next>Next: Venue needs <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </section>
+
+        <!-- STEP 2 -->
+        <section class="panel" data-panel="1">
+          <h2>Venue needs</h2>
+          <p class="sub">The more you tell us, the better the shortlist. All of this is optional.</p>
+
+          <div class="field" id="f-services">
+            <label>What do you need help with? <span class="hint">Select all that apply</span></label>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="Service" value="Conference venue finding"><span>Conference venue</span></label>
+              <label class="chip"><input type="checkbox" name="Service" value="Group accommodation"><span>Group accommodation</span></label>
+              <label class="chip"><input type="checkbox" name="Service" value="Product launch / event"><span>Product launch / event</span></label>
+              <label class="chip"><input type="checkbox" name="Service" value="Corporate retreat"><span>Corporate retreat</span></label>
+              <label class="chip"><input type="checkbox" name="Service" value="Meeting space"><span>Meeting space</span></label>
+              <label class="chip"><input type="checkbox" name="Service" value="Corporate accommodation"><span>Corporate accommodation</span></label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="duration">Event duration</label>
+            <select id="duration" name="Duration">
+              <option value="">Select...</option>
+              <option>Half day</option><option>Full day</option><option>2 days</option><option>3 days</option><option>4 days</option>
+              <option>5 days</option><option>1 week</option><option>2 weeks</option><option>1 month+</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="accom">Accommodation required?</label>
+            <select id="accom" name="Accommodation">
+              <option value="">Select...</option>
+              <option>Yes, all delegates</option><option>Yes, some delegates</option><option>No</option><option>Not sure yet</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="venueType">Venue type preference</label>
+            <select id="venueType" name="Venue type">
+              <option value="">No preference</option>
+              <option>Hotel</option><option>Dedicated conference centre</option><option>Boutique / unique space</option>
+              <option>Resort</option><option>CBD / central</option><option>Regional / retreat</option><option>Waterfront</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>What's needed on site? <span class="hint">Select all that apply</span></label>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="Requirements" value="Catering"><span>Catering</span></label>
+              <label class="chip"><input type="checkbox" name="Requirements" value="AV / technology"><span>AV / technology</span></label>
+              <label class="chip"><input type="checkbox" name="Requirements" value="Breakout rooms"><span>Breakout rooms</span></label>
+              <label class="chip"><input type="checkbox" name="Requirements" value="Parking"><span>Parking</span></label>
+              <label class="chip"><input type="checkbox" name="Requirements" value="Accessibility"><span>Accessibility</span></label>
+              <label class="chip"><input type="checkbox" name="Requirements" value="Team activities"><span>Team activities</span></label>
+              <label class="chip"><input type="checkbox" name="Requirements" value="Dinner / networking space"><span>Dinner / networking</span></label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="setup">Room setup preference</label>
+            <select id="setup" name="Room setup">
+              <option value="">Not sure / flexible</option>
+              <option>Theatre</option><option>Classroom</option><option>Boardroom</option><option>Banquet</option>
+              <option>Cabaret</option><option>U-shape</option><option>Cocktail / standing</option>
+            </select>
+          </div>
+
+          <div class="row">
+            <div class="field"><label for="budgetPp">Budget per delegate (per day)</label><input type="text" id="budgetPp" name="Budget per delegate" placeholder="e.g. $120"></div>
+            <div class="field"><label for="budgetTotal">Total event budget</label><input type="text" id="budgetTotal" name="Total budget" placeholder="e.g. $25,000"></div>
+          </div>
+
+          <div class="field">
+            <label for="notes">Anything specific we should know?</label>
+            <textarea id="notes" name="Notes" placeholder="e.g. Must be near a train station. Some delegates have dietary requirements. We've used a particular venue before and want something different."></textarea>
+          </div>
+
+          <div class="actions">
+            <button type="button" class="btn btn--ghost" data-back><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back</button>
+            <button type="button" class="btn btn--navy" data-next>Next: Your details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </section>
+
+        <!-- STEP 3 -->
+        <section class="panel" data-panel="2">
+          <h2>Your details</h2>
+          <p class="sub">So we can get in touch about your shortlist.</p>
+
+          <div class="row">
+            <div class="field" id="f-last"><label for="last">Last name <span class="req">*</span></label><input type="text" id="last" name="Last name" placeholder="Smith" required autocomplete="family-name"><div class="err">Required.</div></div>
+            <div class="field" id="f-phone"><label for="phone">Phone number <span class="req">*</span></label><input type="tel" id="phone" name="Phone" placeholder="+61 4__ ___ ___" required autocomplete="tel"><div class="err">Please enter a phone number.</div></div>
+          </div>
+          <div class="field" id="f-company"><label for="company">Company / organisation <span class="req">*</span></label><input type="text" id="company" name="Company" placeholder="Acme Corporation" required autocomplete="organization"><div class="err">Required.</div></div>
+          <div class="row">
+            <div class="field">
+              <label for="role">Your role</label>
+              <select id="role" name="Role" autocomplete="organization-title">
+                <option value="">Select your role...</option>
+                <option>Executive assistant / PA</option><option>Events coordinator</option><option>Office manager</option>
+                <option>Marketing manager</option><option>HR / People &amp; culture</option><option>Business owner</option>
+                <option>Government / public sector</option><option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="referral">How did you hear about us?</label>
+              <select id="referral" name="Referral">
+                <option value="">Select...</option>
+                <option>Google search</option><option>Word of mouth / referral</option><option>We've used CVBS before</option>
+                <option>LinkedIn</option><option>Email</option><option>Other</option>
+              </select>
+            </div>
+          </div>
+
+          <p class="send-to" id="sendTo" hidden>We will send your shortlist to <strong id="sendToAddr"></strong>.</p>
+
+          <p class="privacy-note">By submitting, you agree that CVBS may use these details to respond to your brief and share relevant event requirements with venues when sourcing options. <a href="/privacy/">How we handle your information</a>.</p>
+          <div class="form-error" id="formError" role="alert" hidden>Online submission is temporarily unavailable. Your details are still on this page. Please use the <a href="/contact-us/">contact page</a> to reach the CVBS team directly.</div>
+
+          <div class="actions">
+            <button type="button" class="btn btn--ghost" data-back><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back</button>
+            <button type="submit" class="btn btn--navy" id="submitBtn">Submit brief <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </section>
+      </form>
+
+      <!-- success -->
+      <div class="success" id="success">
+        <div class="success__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h2>Thank you, we have your brief.</h2>
+        <p>One of the team will be in touch, and you will have a costed shortlist within 48 hours. It costs you nothing.</p>
+        <p id="successRef" hidden style="color:#666C73;font-size:.95rem"></p>
+        <a href="/" class="btn btn--navy" style="display:inline-flex">Back to home</a>
+      </div>
+    </div>
+
+    <aside class="aside">
+      <div class="aside__card">
+        <h3>What happens next</h3>
+        <ul class="aside__list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> We go looking, and negotiate rates on your behalf.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> A costed shortlist lands in your inbox within 48 hours.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> You choose, and we handle the booking. Free to you, always.</li>
+        </ul>
+      </div>
+      <p class="aside__note">Would you rather talk it through first? You will find us on the <a href="/contact-us/">contact page</a>. We have been finding the right rooms since 1989.</p>
+    </aside>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-sub">
+      <div class="footer-sub__copy"><span class="eyebrow">Negotiated venue offers</span>
+        <h2 class="footer-sub__title">Hear about the next one first.</h2>
+        <p class="footer-sub__lead">Every so often we negotiate a rate or an inclusion worth knowing about. We send those to the people planning events, and nothing else.</p></div>
+      <form class="sub-form" data-subscribe action="https://conferencevenues.us8.list-manage.com/subscribe/post?u=cbdec96862600286c6b1444dd&amp;id=fd4e158c05" method="POST" target="_blank">
+        <input type="hidden" name="u" value="cbdec96862600286c6b1444dd">
+        <input type="hidden" name="id" value="fd4e158c05">
+        <input type="text" name="b_cbdec96862600286c6b1444dd_fd4e158c05" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true" value="">
+        <label class="sr-only" for="footer-sub-email">Work email</label>
+        <div class="sub-row">
+          <input id="footer-sub-email" type="email" name="EMAIL" required placeholder="Your work email" autocomplete="email">
+          <button type="submit" class="btn btn--teal">Send me offers <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <p class="sub-ok" data-form-success hidden>Thank you, you are on the list. We will be in touch the next time we have something worth sharing.</p>
+        <p class="sub-fine">Occasional emails. Unsubscribe anytime. We use your email only for CVBS updates.</p>
+      </form>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <img src="/assets/img/logo.png" alt="CVBS" width="42" height="36">
+        <p class="fnote">A free, worldwide venue finding service for conferences, events, group accommodation and corporate stays. Run on relationships since 1989.</p>
+        <div class="footer-contact" style="margin-top:1.4rem">
+          <a href="tel:0414784999"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg> 0414 784 999</a>
+          <a href="mailto:karen@conferencevenues.com.au"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> karen@conferencevenues.com.au</a>
+        </div>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="/conference-venue-finding/">Conference venue finding</a></li><li><a href="/group-accommodation/">Group accommodation</a></li><li><a href="/events/">Product launches & events</a></li><li><a href="/corporate-accommodation/">Corporate accommodation</a></li></ul></div><div><h4>Company</h4><ul><li><a href="/how-it-works/">How it works</a></li><li><a href="/destinations/">Destinations</a></li><li><a href="/about/">About</a></li><li><a href="/client-stories/">Client stories</a></li><li><a href="/how-we-are-paid/">How we're paid</a></li><li><a href="/faq/">FAQ</a></li></ul></div><div><h4>More</h4><ul><li><a href="/offers/">Current offers</a></li><li><a href="/guides/">Blog</a></li><li><a href="/contact-us/">Contact</a></li><li><a href="/submit-a-brief/">Get My Shortlist</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Conference Venues and Booking Services. Worldwide Venue Finding Solutions.</span>
+      <span class="footer-legal"><a href="/privacy/">Privacy</a> <a href="/terms/">Terms</a></span>
+      <span class="footer-credit">Designed &amp; built by <a href="https://theserviceedit.com" target="_blank" rel="noopener">The Service Edit</a></span>
+    </div>
+  </div>
+</footer>
+<script>/* Footer sign-up: same Mailchimp JSONP as assets/js/site.js, which this page does not load. */
+(function(){var f=document.querySelector('.site-footer [data-subscribe]');if(!f)return;
+f.addEventListener('submit',function(e){e.preventDefault();var em=f.querySelector('input[type="email"]');
+if(em&&!em.checkValidity()){em.reportValidity();return;}var hp=f.querySelector('input[name^="b_"]');if(hp&&hp.value)return;
+var b=f.querySelector('button[type="submit"]'),bh=b?b.innerHTML:'';if(b){b.disabled=true;b.textContent='Sending\u2026';}
+var cb='mcjsonp'+Date.now()+Math.floor(Math.random()*1e5),s=document.createElement('script'),t;
+function end(ok){clearTimeout(t);try{delete window[cb]}catch(x){window[cb]=undefined}if(s.parentNode)s.parentNode.removeChild(s);
+if(ok){var r=f.querySelector('.sub-row'),fi=f.querySelector('.sub-fine'),o=f.querySelector('[data-form-success]');if(r)r.style.display='none';if(fi)fi.style.display='none';if(o)o.hidden=false;}
+else if(b){b.disabled=false;b.innerHTML=bh;alertless();}}
+function alertless(){var m=f.querySelector('.sub-err');if(!m){m=document.createElement('p');m.className='sub-fine sub-err';m.setAttribute('role','alert');f.appendChild(m);}m.textContent='We could not add your email. Please try again.';}
+window[cb]=function(d){end(d&&(d.result==='success'||/already subscribed/i.test(d.msg||'')));};
+s.onerror=function(){end(false)};t=setTimeout(function(){end(false)},12000);
+s.src=f.action.replace(/&amp;/g,'&')+'&EMAIL='+encodeURIComponent(em.value)+'&c='+cb;document.head.appendChild(s);});})();
+</script>
+
+
+<script>
+  // hamburger
+  (function(){var t=document.getElementById('navToggle'),m=document.getElementById('mobileMenu'),lastFocus;if(!t||!m)return;
+    function set(o){
+      if(o)lastFocus=document.activeElement;
+      m.classList.toggle('open',o);document.body.classList.toggle('menu-open',o);t.setAttribute('aria-expanded',o?'true':'false');m.setAttribute('aria-hidden',o?'false':'true');t.setAttribute('aria-label',o?'Close menu':'Open menu');
+      if(o){setTimeout(function(){var first=m.querySelector('a');if(first)first.focus();},0);}else if(lastFocus&&lastFocus.focus){lastFocus.focus();}
+    }
+    t.addEventListener('click',function(){set(!m.classList.contains('open'));});
+    [].forEach.call(m.querySelectorAll('a'),function(a){a.addEventListener('click',function(){set(false);});});
+    document.addEventListener('keydown',function(e){
+      if(!m.classList.contains('open'))return;
+      if(e.key==='Escape'){e.preventDefault();set(false);return;}
+      if(e.key==='Tab'){
+        var links=[].slice.call(m.querySelectorAll('a'));if(!links.length)return;
+        var first=links[0],last=links[links.length-1];
+        if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+        else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+      }
+    });
+  })();
+
+  // wizard
+  (function(){
+    var form=document.getElementById('briefForm');
+    var panels=[].slice.call(document.querySelectorAll('.panel'));
+    var stepsEl=document.getElementById('steps');
+    var stepBtns=[].slice.call(stepsEl.querySelectorAll('.step'));
+    var cur=0, reached=0, draftKey='cvbs-brief-draft-v1', saveTimer;
+
+    var locSel=document.getElementById('location'), locOther=document.getElementById('f-location-other');
+    /* 7 Sep 2026: a brief is rarely a point on a map. "Somewhere within two
+       hours of Brisbane" is the shape most of them arrive in, and the old form
+       had nowhere to put it, so the catchment was either lost or typed into
+       the notes where nobody sourced against it. The city is the origin, the
+       radius is the brief. */
+    var radiusField=document.getElementById('f-radius'), radiusOrigin=document.getElementById('radiusOrigin');
+    function radiusApplies(){
+      var v=locSel.value;
+      return !!v && v!=='International' && v!=='Flexible / open to suggestions';
+    }
+    function syncRadius(){
+      var on=radiusApplies();
+      radiusField.style.display=on?'block':'none';
+      if(!on){
+        [].forEach.call(document.querySelectorAll('input[name="Travel radius"]'),function(r){r.checked=false;});
+        return;
+      }
+      var name;
+      if(locSel.value==='Other'){
+        var typed=(document.getElementById('locationOther').value||'').trim();
+        name=typed?typed.split(',')[0].trim():'the location you have given';
+      }else{
+        name=locSel.value.split(',')[0].trim();
+      }
+      radiusOrigin.textContent=name;
+    }
+    locSel.addEventListener('change',function(){
+      var v=locSel.value, show=(v==='Other'||v==='International');
+      locOther.style.display=show?'block':'none';
+      document.getElementById('locationOther').required=show;
+      if(show){
+        var intl=(v==='International');
+        document.getElementById('locationOtherLabel').textContent=intl?'Which city or country?':'Please specify location';
+        document.getElementById('locationOther').placeholder=intl?'e.g. Singapore, Bali, Fiji, Queenstown':'e.g. Darwin, NT or Regional Victoria';
+      }
+      syncRadius();
+    });
+    document.getElementById('locationOther').addEventListener('input',syncRadius);
+    syncRadius();
+    /* 7 Sep 2026: delegates is a typed number, not a range. A brief that says
+       "100-200" is not a brief we can source against, and every one of them
+       cost an email back to ask. Digits only, so the field cannot hold prose. */
+    var delEl=document.getElementById('delegates');
+    if(delEl) delEl.addEventListener('input',function(){
+      var v=delEl.value.replace(/[^0-9]/g,'');
+      if(v!==delEl.value) delEl.value=v;
+    });
+    var flex=document.getElementById('flexDates'), sd=document.getElementById('startDate'), ed=document.getElementById('endDate');
+    flex.addEventListener('change',function(){ var d=flex.checked; sd.disabled=d; ed.disabled=d; sd.style.opacity=ed.style.opacity=d?.5:1; });
+    /* 19 Oct 2026: no dates in the past. min stops the calendar offering them; validate() catches typed ones. */
+    function cvbsToday(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
+    sd.min=ed.min=cvbsToday();
+    sd.addEventListener('change',function(){var t=cvbsToday();ed.min=(sd.value&&sd.value>t)?sd.value:t;});
+    /* 19 Oct 2026: open the calendar on a click anywhere in the date box, not only on the small icon. */
+    [sd,ed].forEach(function(el){el.addEventListener('click',function(){try{if(!el.disabled&&el.showPicker)el.showPicker();}catch(ignore){}});});
+    /* 19 Oct 2026: iPhone Safari fills in today's date as soon as the box is tapped, even if nothing is chosen.
+       An event starting today is not a real brief, so if the box was empty and is left holding today, empty it again. */
+    [sd,ed].forEach(function(el){
+      el.addEventListener('focus',function(){el.setAttribute('data-was',el.value||'');});
+      el.addEventListener('blur',function(){
+        if(el.getAttribute('data-was')===''&&el.value===cvbsToday()){el.value='';if(el===sd)ed.min=cvbsToday();el.dispatchEvent(new Event('input',{bubbles:true}));}
+      });
+    });
+
+    /* ------------------------------------------------------------------
+       Draft state, rebuilt 6 September 2026.
+
+       The old version restored every saved field the moment the page
+       loaded, then let the context scripts below fill only what was still
+       empty. So a half-finished Bunker Bay enquiry survived into a
+       Melbourne shortlist: the notes were already populated, the location
+       was already set, and every guard said "not empty, leave it". A
+       client's brief went out describing the wrong venue in the wrong city.
+
+       A draft now records the context it belongs to. Arriving with a
+       different context does not silently restore anything. The visitor is
+       told a draft exists and chooses. Nothing is ever erased without
+       being asked.
+       ------------------------------------------------------------------ */
+    var CTX_KEYS=['offer','venue','venues','dest','guests','type','accom','filters','calcnote','estimate'];
+    function contextOf(){
+      var p=new URLSearchParams(location.search),out=[];
+      CTX_KEYS.forEach(function(k){var v=p.get(k); if(v) out.push(k+'='+v.slice(0,80));});
+      return out.join('&');
+    }
+    var ctxNow=contextOf();
+
+    /* Notes written by the site are replaceable. Notes typed by a person
+       are not, ever. */
+    window.CVBS_NOTES_GENERATED=false;
+    var notesEl=document.getElementById('notes');
+    if(notesEl){
+      notesEl.addEventListener('input',function(){window.CVBS_NOTES_GENERATED=false;});
+    }
+
+    function saveDraft(){
+      try{
+        var data={};
+        new FormData(form).forEach(function(value,key){
+          if(/^(access_key|subject|from_name|botcheck)$/i.test(key))return;
+          if(Object.prototype.hasOwnProperty.call(data,key)){
+            if(!Array.isArray(data[key]))data[key]=[data[key]];
+            data[key].push(value);
+          }else data[key]=value;
+        });
+        sessionStorage.setItem(draftKey,JSON.stringify(
+          {v:2,ctx:ctxNow,gen:!!window.CVBS_NOTES_GENERATED,saved:Date.now(),data:data}));
+      }catch(ignore){}
+    }
+    function queueDraft(){clearTimeout(saveTimer);saveTimer=setTimeout(saveDraft,150);}
+
+    function readDraft(){
+      try{
+        var raw=sessionStorage.getItem(draftKey);if(!raw)return null;
+        var d=JSON.parse(raw);
+        if(d&&d.v===2&&d.data)return d;
+        return {v:2,ctx:'',gen:false,data:d};   /* a draft from the old format */
+      }catch(ignore){return null;}
+    }
+    function applyDraft(d){
+      if(!d||!d.data)return;
+      [].forEach.call(form.elements,function(el){
+        if(!el.name||!Object.prototype.hasOwnProperty.call(d.data,el.name))return;
+        var saved=Array.isArray(d.data[el.name])?d.data[el.name]:[d.data[el.name]];
+        if(el.type==='checkbox'||el.type==='radio')el.checked=saved.indexOf(el.value)>-1;
+        else el.value=saved[0];
+      });
+      window.CVBS_NOTES_GENERATED=!!d.gen;
+      locSel.dispatchEvent(new Event('change'));
+      flex.dispatchEvent(new Event('change'));
+      /* 19 Oct 2026: never restore today or a past date. iPhone Safari writes today's date the moment the box is tapped, and the draft then kept it. */
+      var t0=cvbsToday(); [sd,ed].forEach(function(el){ if(el.value&&el.value<=t0) el.value=''; });
+      ed.min=(sd.value&&sd.value>t0)?sd.value:t0;
+    }
+    function clearDraft(){try{sessionStorage.removeItem(draftKey);}catch(ignore){}}
+
+    function describe(ctx){
+      if(!ctx)return 'an earlier event';
+      var p=new URLSearchParams(ctx);
+      var bits=[];
+      if(p.get('venue'))bits.push(p.get('venue'));
+      if(p.get('offer'))bits.push('the '+p.get('offer')+' offer');
+      if(p.get('venues'))bits.push(p.get('venues').split(',').length+' shortlisted venues');
+      if(p.get('dest'))bits.push('in '+p.get('dest'));
+      return bits.length?bits.join(' '):'an earlier event';
+    }
+
+    function offerChoice(d){
+      var box=document.createElement('div');
+      box.className='draft-choice';
+      box.setAttribute('role','status');
+      box.innerHTML='<p><b>You have an unfinished brief</b> for '+
+        describe(d.ctx).replace(/[<>]/g,'')+
+        '. This page opened with different details, so we have not mixed the two.</p>'+
+        '<div class="draft-choice__acts">'+
+        '<button type="button" class="btn btn--teal btn--sm" data-draft="new">Start a new brief</button>'+
+        '<button type="button" class="btn btn--ghost btn--sm" data-draft="resume">Pick up the old one</button>'+
+        '</div>';
+      form.insertBefore(box,form.firstChild);
+      box.addEventListener('click',function(e){
+        var b=e.target.closest('[data-draft]'); if(!b)return;
+        if(b.getAttribute('data-draft')==='resume'){
+          [].slice.call(document.querySelectorAll('#offerBanner')).forEach(function(el){el.hidden=true;});
+          applyDraft(d);
+        }else{
+          clearDraft(); newDraftId();
+        }
+        box.remove();
+        saveDraft();
+      });
+    }
+
+    var existing=readDraft();
+    if(existing){
+      if(!ctxNow || existing.ctx===ctxNow){
+        applyDraft(existing);                    /* same event, carry on */
+      }else{
+        offerChoice(existing);                   /* different event, ask */
+      }
+    }
+
+    form.addEventListener('input',queueDraft);
+    form.addEventListener('change',queueDraft);
+    var emailEl=document.getElementById('email');
+    if(emailEl){emailEl.addEventListener('input',renderSummary);emailEl.addEventListener('blur',renderSummary);}
+
+    /* The only field where a mistake actually loses the lead is the email
+       address, so that is the only thing restated before the button. The old
+       block replayed every answer in raw form (2026-09-17, 50000) directly
+       above the CTA, which bought no data quality and cost attention at the
+       moment of highest intent. Removed 8 Sep 2026. What was prefilled for the
+       visitor is still announced by #offerBanner at the top of the form. */
+    function renderSummary(){
+      var box=document.getElementById('sendTo'),
+          addr=document.getElementById('sendToAddr'),
+          email=document.getElementById('email');
+      if(!box||!addr||!email)return;
+      var v=(email.value||'').trim();
+      if(!v){box.hidden=true;return;}
+      addr.textContent=v;
+      box.hidden=false;
+    }
+
+    function show(i){
+      cur=i; reached=Math.max(reached,i);
+      panels.forEach(function(p,k){p.classList.toggle('active',k===i);});
+      if(i===panels.length-1){renderSummary();}
+      stepBtns.forEach(function(b,k){b.classList.toggle('active',k===i);});
+      stepsEl.className='steps s'+(i+1);
+      window.scrollTo({top:document.querySelector('.head').offsetHeight-40,behavior:'smooth'});
+    }
+    /* Accessible validation, 11 Sep 2026. The red border was the only signal,
+       so a screen reader user heard nothing. Each invalid control now carries
+       aria-invalid and points at its own error text, focus goes to the first
+       problem, and each step change moves focus to that step's heading. */
+    function mark(el,bad){
+      el.classList.toggle('invalid',bad);
+      var err=el.querySelector('.err');
+      if(err&&!err.id)err.id=(el.id||'field')+'-err';
+      [].forEach.call(el.querySelectorAll('input,select,textarea'),function(c){
+        if(bad)c.setAttribute('aria-invalid','true');else c.removeAttribute('aria-invalid');
+        if(!err)return;
+        var d=(c.getAttribute('aria-describedby')||'').split(/\s+/).filter(function(x){return x&&x!==err.id;});
+        if(bad)d.push(err.id);
+        if(d.length)c.setAttribute('aria-describedby',d.join(' '));else c.removeAttribute('aria-describedby');
+      });
+    }
+    function focusFirstInvalid(){
+      var c=panels[cur]&&panels[cur].querySelector('.invalid input:not([type="hidden"]),.invalid select,.invalid textarea');
+      if(c)c.focus();
+    }
+    function focusStep(){
+      var h=panels[cur]&&panels[cur].querySelector('h2');
+      if(!h)return;
+      h.setAttribute('tabindex','-1');
+      try{h.focus({preventScroll:true});}catch(ignore){h.focus();}
+    }
+    function validate(step){
+      var ok=true;
+      if(step===0){
+        var loc=document.getElementById('location'); mark(document.getElementById('f-location'),!loc.value); if(!loc.value)ok=false;
+        var detail=document.getElementById('locationOther'),needsDetail=(loc.value==='Other'||loc.value==='International'),missingDetail=needsDetail&&!detail.value.trim();
+        mark(document.getElementById('f-location-other'),missingDetail);if(missingDetail)ok=false;
+        var needsRadius=radiusApplies(),missingRadius=needsRadius&&!form.querySelector('input[name="Travel radius"]:checked');
+        mark(document.getElementById('f-radius'),missingRadius);if(missingRadius)ok=false;
+        var del=document.getElementById('delegates');
+        var delN=parseInt(String(del.value).replace(/[^0-9]/g,''),10);
+        var badDel=!(delN>0);
+        mark(document.getElementById('f-delegates'),badDel); if(badDel)ok=false;
+        var tdy=cvbsToday(), past=!flex.checked&&((sd.value&&sd.value<tdy)||(ed.value&&ed.value<tdy));
+        var badDates=!!(past||(!flex.checked&&sd.value&&ed.value&&ed.value<sd.value));
+        var dErr=document.querySelector('#f-dates .err'); if(dErr) dErr.textContent=past?'Please choose dates from today onwards.':'The end date must be on or after the start date.';
+        mark(document.getElementById('f-dates'),badDates);if(badDates)ok=false;
+        /* 3 Nov 2026: first name and email moved to step 1, so an unfinished brief can still be followed up. */
+        var fn=document.getElementById('first').value.trim(); mark(document.getElementById('f-first'),!fn); if(!fn)ok=false;
+        var em1=document.getElementById('email'); var ev1=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em1.value.trim()); mark(document.getElementById('f-email'),!ev1); if(!ev1)ok=false;
+      }
+      if(step===2){
+        [['last','f-last'],['company','f-company']].forEach(function(p){
+          var v=document.getElementById(p[0]).value.trim(); mark(document.getElementById(p[1]),!v); if(!v)ok=false;
+        });
+        /* 21 Oct 2026: phone is required. At least 8 digits, so a stray character cannot pass. */
+        var phD=String(document.getElementById('phone').value).replace(/[^0-9]/g,'').length; var phOk=phD>=8&&phD<=15; mark(document.getElementById('f-phone'),!phOk); if(!phOk)ok=false;
+      }
+      return ok;
+    }
+
+    [].forEach.call(document.querySelectorAll('[data-next]'),function(b){b.addEventListener('click',function(){ if(validate(cur)){ var done=cur; savePartial(); show(cur+1); focusStep(); track('brief_step_complete',{step_number:done+1}); } else focusFirstInvalid(); });});
+    [].forEach.call(document.querySelectorAll('[data-back]'),function(b){b.addEventListener('click',function(){ show(cur-1); focusStep(); });});
+    stepBtns.forEach(function(b,k){b.addEventListener('click',function(){ if(k<=reached){ show(k); focusStep(); } });});
+
+    /* ---- brief store ------------------------------------------------------
+       Paste the Apps Script web app URL here after deploying brief-store.
+       BRIEF_KEY must match SHARED_KEY in brief-store/Code.gs. While the
+       endpoint is empty the form shows its honest fallback and sends the
+       visitor to the contact page rather than pretending a brief was received.
+       --------------------------------------------------------------------- */
+    var BRIEF_ENDPOINT = "https://script.google.com/macros/s/AKfycbxnRCSlKD_vom6CI6_yJnEAPeoehRM-UD4mY9EpIJMag_QMUohrKL_2p1m9RAoadOxntg/exec";
+    var BRIEF_KEY      = "cvbs-2026-brief";
+
+    var FIELD_MAP = {
+      'Service':'services', 'Preferred location':'location', 'Location detail':'locationDetail',
+      'Travel radius':'radius', 'Delegates':'delegates', 'Start date':'startDate',
+      'End date':'endDate', 'Flexible dates':'flexibleDates', 'Duration':'duration',
+      'Accommodation':'accommodation', 'Venue type':'venueType', 'Requirements':'requirements',
+      'Room setup':'setup', 'Budget per delegate':'budgetPp', 'Total budget':'budgetTotal',
+      'Notes':'notes', 'First name':'first', 'Last name':'last', 'Email':'email',
+      'Phone':'phone', 'Company':'company', 'Role':'role', 'Referral':'referral',
+      'Offer':'offer', 'Venue':'venue'
+    };
+    var MULTI = { 'Service':1, 'Requirements':1 };
+
+    /* ---- unfinished briefs, 3 Nov 2026 ---------------------------------
+       Each time a visitor clicks Next, what they have entered so far is
+       saved to the "unfinished" tab of the CVBS Briefs sheet, under a random
+       draft id kept in this tab. If they submit, the brief store marks that
+       draft done. If they do not, one follow-up email goes from AJ about
+       half an hour later. Fire and forget: a failed save never blocks the
+       form. */
+    var BRIEF_TEST = false;
+    var DRAFT_ID_KEY = 'cvbs-brief-draft-id';
+    function draftId(){
+      var id='';
+      try{ id=sessionStorage.getItem(DRAFT_ID_KEY)||''; }catch(ignore){}
+      if(!/^[a-f0-9]{32}$/.test(id)){
+        var a=new Uint8Array(16);
+        try{ crypto.getRandomValues(a); }catch(ignore){ for(var i=0;i<16;i++)a[i]=Math.floor(Math.random()*256); }
+        id=[].map.call(a,function(x){return ('0'+x.toString(16)).slice(-2);}).join('');
+        try{ sessionStorage.setItem(DRAFT_ID_KEY,id); }catch(ignore){}
+      }
+      return id;
+    }
+    function newDraftId(){ try{ sessionStorage.removeItem(DRAFT_ID_KEY); }catch(ignore){} }
+    function collectFields(){
+      var fd = new FormData(form), fields = {};
+      Object.keys(FIELD_MAP).forEach(function(name){
+        var key=FIELD_MAP[name];
+        if(MULTI[name]) fields[key]=fd.getAll(name).filter(String);
+        else fields[key]=(fd.get(name)||'').toString().trim();
+      });
+      return fields;
+    }
+    /* 5 Nov 2026: saved as soon as a valid email is in, not only on Next. After
+       that it re-saves when the visitor leaves a field or the page, and only if
+       something changed. */
+    var lastPartial='', partialTimer=null, briefSent=false;
+    function emailOk(){ var em=document.getElementById('email'); return !!em && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em.value.trim()); }
+    function savePartial(){
+      try{
+        clearTimeout(partialTimer);
+        if(briefSent||!emailOk())return;
+        if(!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]{40,}\/exec$/.test(BRIEF_ENDPOINT))return;
+        if((new FormData(form).get('botcheck')||'').toString())return;
+        var fields=collectFields(), sig=JSON.stringify(fields);
+        if(sig===lastPartial)return;
+        lastPartial=sig;
+        fetch(BRIEF_ENDPOINT,{
+          method:'POST', keepalive:true,
+          headers:{'Content-Type':'text/plain;charset=utf-8'},
+          body:JSON.stringify({key:BRIEF_KEY, action:'partial', draftId:draftId(), path:location.pathname, test:BRIEF_TEST, fields:fields})
+        }).catch(function(){ lastPartial=''; });
+      }catch(ignore){}
+    }
+    function savePartialSoon(){ clearTimeout(partialTimer); partialTimer=setTimeout(savePartial,1200); }
+    form.addEventListener('focusout',function(){ if(emailOk()) savePartialSoon(); });
+    document.addEventListener('visibilitychange',function(){ if(document.visibilityState==='hidden') savePartial(); });
+    window.addEventListener('pagehide',savePartial);
+    function track(name,params){ try{ if(typeof gtag==='function') gtag('event',name,params||{}); }catch(ignore){} }
+
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(!validate(0)){show(0);focusFirstInvalid();return;}
+      if(!validate(2)){focusFirstInvalid();return;}
+      var btn=document.getElementById('submitBtn'),btnHtml=btn.innerHTML,error=document.getElementById('formError');
+      error.hidden=true;
+      if(!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]{40,}\/exec$/.test(BRIEF_ENDPOINT)){
+        error.hidden=false;error.scrollIntoView({behavior:'smooth',block:'center'});return;
+      }
+      btn.disabled=true; btn.textContent='Sending…';
+      briefSent=true; clearTimeout(partialTimer);
+
+      var fd=new FormData(form), fields=collectFields();
+
+      /* text/plain keeps the browser from sending a CORS preflight, which an
+         Apps Script web app cannot answer. Same pattern as the review tool. */
+      fetch(BRIEF_ENDPOINT,{
+        method:'POST',
+        headers:{'Content-Type':'text/plain;charset=utf-8'},
+        body:JSON.stringify({
+          key:BRIEF_KEY,
+          page:(location.pathname.split('/').pop()||'/submit-a-brief/'),
+          botcheck:(fd.get('botcheck')||'').toString(),
+          draftId:draftId(),
+          test:BRIEF_TEST,
+          fields:fields
+        })
+      })
+        .then(function(r){return r.json();})
+        .then(function(j){
+          if(j&&j.ok===true){
+            try{sessionStorage.removeItem(draftKey);}catch(ignore){}
+            newDraftId();
+            track('generate_lead',{form:'brief'});
+            if(j.ref){var rf=document.getElementById('successRef');
+              if(rf){rf.textContent='Your reference is '+j.ref+'. Quote it if you need to add anything.';rf.hidden=false;}}
+            form.style.display='none'; stepsEl.style.display='none';
+            document.getElementById('success').classList.add('show');
+            window.scrollTo({top:0,behavior:'smooth'});
+          }
+          else { briefSent=false; btn.disabled=false; btn.innerHTML=btnHtml; error.hidden=false; error.scrollIntoView({behavior:'smooth',block:'center'}); }
+        })
+        .catch(function(){ briefSent=false; btn.disabled=false; btn.innerHTML=btnHtml; error.hidden=false; error.scrollIntoView({behavior:'smooth',block:'center'}); });
+    });
+  })();
+</script>
+<script>
+/* Carry an offer enquiry through from the offers page, and prefill what the offer already tells us */
+(function(){
+  var raw=new URLSearchParams(location.search).get('offer');
+  if(!raw) return;
+  raw=raw.replace(/[<>]/g,'').slice(0,120);
+
+  /* One record per live offer. Keys are matched loosely, so both
+     ?offer=Hamilton%20Island and ?offer=hamilton-island work.
+     Remove a record the day its offer expires: an old link must not write an
+     expired offer into a client's brief. Ace Hotel Sydney and Hyatt Place
+     Melbourne Caribbean Park were removed on 6 September 2026, both having
+     ended 31 August 2026. */
+/*OFFERS:BRIEF:START*/
+  /* GENERATED by _offers-source/build_offers.py. Do not hand-edit.
+     Built 2026-12-21. One record per offer live now or due to go live, keyed on both the
+     venue name and the slug so either form of ?offer= resolves. Each record
+     carries its from/until dates and the page ignores it outside them, so an
+     old link can never write an expired or unlaunched offer into a brief. */
+  var OFFERS={
+    'novotelbrisbanesouthbank':{
+      from:'2027-01-13',
+      until:'2027-03-31',
+      label:'Novotel Brisbane South Bank',
+      location:'Brisbane, QLD',
+      locationDetail:'South Brisbane',
+      venueType:'Hotel',
+      services:['Conference venue finding'],
+      note:'I saw the Novotel Brisbane South Bank Q1 offer: a drink at High Road Bar & Grill with a full-day boardroom booking, a lunch upgrade for 25 or more, or $39 breakfast and a complimentary room for groups. Please check availability against our dates.'
+    },
+    'crystalbrookvincent':{
+      until:'2027-12-30',
+      label:'Crystalbrook Vincent',
+      location:'Brisbane, QLD',
+      locationDetail:'',
+      venueType:'Hotel',
+      services:['Conference venue finding'],
+      note:'I saw the Crystalbrook Vincent offer: a free coffee cart, cheese and aperitivo, or Premium Day Delegate Package upgrade, or all three on a three-day event. Please check availability against our dates.'
+    },
+    'thewestinsingapore':{
+      until:'2026-12-30',
+      label:'The Westin Singapore',
+      location:'International',
+      locationDetail:'Marina Bay, Singapore',
+      venueType:'Hotel',
+      services:['Conference venue finding','Group accommodation'],
+      note:'I saw The Westin Singapore offer: room rates from SGD 330, 5% off the master bill, double Marriott Bonvoy points and a free room night for every 30 booked, on bookings made by 30 December 2026. Please check availability against our dates.'
+    },
+    'westinsingapore':{
+      until:'2026-12-30',
+      label:'The Westin Singapore',
+      location:'International',
+      locationDetail:'Marina Bay, Singapore',
+      venueType:'Hotel',
+      services:['Conference venue finding','Group accommodation'],
+      note:'I saw The Westin Singapore offer: room rates from SGD 330, 5% off the master bill, double Marriott Bonvoy points and a free room night for every 30 booked, on bookings made by 30 December 2026. Please check availability against our dates.'
+    },
+    'vocodarwinsuites':{
+      until:'2027-02-28',
+      label:'voco Darwin Suites',
+      location:'Darwin, NT',
+      locationDetail:'',
+      venueType:'Hotel',
+      services:['Conference venue finding','Group accommodation'],
+      note:'I saw the voco Darwin Suites offer: a free inclusion on the full day delegate package, another on a plated dinner, and special group rates with a free room for every 15 booked. Please check availability against our dates.'
+    }
+  };
+/*OFFERS:BRIEF:END*/
+
+  var key=raw.toLowerCase().replace(/[^a-z0-9]/g,'');
+  var data=OFFERS[key]||null;
+  /* 21 Dec 2026: ignore an offer outside its from/until dates (Brisbane time), so a scheduled
+     or closed offer never prefills, whatever day the page was built. */
+  if(data){try{var td=new Intl.DateTimeFormat('en-CA',{timeZone:'Australia/Brisbane',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());if((data.from&&td<data.from)||(data.until&&td>data.until))data=null;}catch(e){}}
+  var label=data?data.label:raw;
+  var filled=[];
+
+  var el=function(id){return document.getElementById(id);};
+  var f;
+  if((f=el('offerField'))) f.value=label;
+  if((f=el('offerName'))) f.textContent=label;
+  var subj=document.querySelector('input[name="subject"]'); if(subj) subj.value='Offer enquiry: '+label;
+
+  if(data){
+    /* Never overwrite something the visitor has already chosen. */
+    var loc=el('location');
+    if(loc&&!loc.value&&data.location){
+      var hit=[].slice.call(loc.options).some(function(o){
+        if(o.value===data.location||o.text===data.location){loc.value=o.value;return true;}
+        return false;});
+      if(hit){
+        loc.dispatchEvent(new Event('change',{bubbles:true}));
+        var detail=el('locationOther');
+        if(detail&&!detail.value&&data.locationDetail){detail.value=data.locationDetail;detail.dispatchEvent(new Event('input',{bubbles:true}));}
+        filled.push(data.locationDetail||data.location);
+      }
+    }
+
+    var vt=el('venueType');
+    if(vt&&!vt.value&&data.venueType){
+      [].slice.call(vt.options).forEach(function(o){if(o.text===data.venueType)vt.value=o.value||o.text;});
+      if(vt.value){vt.dispatchEvent(new Event('change',{bubbles:true}));filled.push('venue type');}
+    }
+
+    var tick=function(name,values,announce){
+      if(!values||!values.length)return;
+      var boxes=[].slice.call(document.querySelectorAll('input[name="'+name+'"]'));
+      if(boxes.some(function(b){return b.checked;}))return;
+      boxes.forEach(function(b){
+        if(values.indexOf(b.value)>-1){b.checked=true;b.dispatchEvent(new Event('change',{bubbles:true}));if(announce)filled.push(announce);}
+      });
+    };
+    tick('Service',data.services,null);
+    tick('Requirements',data.requirements,'the AV requirement');
+  }
+
+  var notes=el('notes');
+  if(notes&&(!notes.value||window.CVBS_NOTES_GENERATED)){
+    notes.value=data?data.note:'I would like to enquire about the '+label+' offer.';
+    /* 23 Nov 2026: the offer page lets the organiser choose their extras and sends
+       them here as ?picks=. Said in the notes, where they can see and change it. */
+    var picks=(new URLSearchParams(location.search).get('picks')||'').replace(/[<>]/g,'').slice(0,300);
+    if(picks){notes.value+=' The extras we would choose: '+picks+'.';filled.push('the extras you chose');}
+    window.CVBS_NOTES_GENERATED=true;
+    notes.dispatchEvent(new Event('input',{bubbles:true}));
+    window.CVBS_NOTES_GENERATED=true;
+  }
+
+  var hint=el('offerFilled');
+  if(hint&&filled.length){
+    hint.textContent=' We have pre-filled '+
+      (filled.length>1?filled.slice(0,-1).join(', ')+' and '+filled[filled.length-1]:filled[0])+
+      '. Change anything that is not right.';
+  }
+
+  if((f=el('offerBanner'))){f.hidden=false;f.style.display='flex';}
+})();
+</script>
+<script>
+/* Carry the homepage concierge enquiry through (dest / guests / type / accom) */
+(function(){
+  var p=new URLSearchParams(location.search);
+  var clean=function(v){return v?v.replace(/[<>]/g,'').slice(0,80):'';};
+  var dest=clean(p.get('dest')),guests=clean(p.get('guests')),type=clean(p.get('type')),accom=p.get('accom');
+  if(!dest&&!guests&&!type) return;
+  var loc=document.getElementById('location');
+  if(loc&&dest){
+    var norm=function(v){return (v||'').split(',')[0].trim().toLowerCase();};
+    var hit=[].slice.call(loc.options).some(function(o){
+      if(!o.value) return false;
+      if(o.value===dest||o.text===dest||norm(o.value)===norm(dest)){loc.value=o.value;return true;}
+      return false;});
+    if(!hit){var oth=document.getElementById('locationOther'); if(oth&&!/suggest/i.test(dest)){loc.value='Other';oth.value=dest;}}
+    loc.dispatchEvent(new Event('change'));
+  }
+  /* guests arrives as a number from the hero form and Delegates now takes one. */
+  var del=document.getElementById('delegates');
+  if(del&&guests&&!del.value){
+    var n=parseInt(String(guests).replace(/[^0-9]/g,''),10);
+    if(n>0){ del.value=String(n); del.dispatchEvent(new Event('input',{bubbles:true})); }
+  }
+  var serviceMap={
+    'Conference':'Conference venue finding',
+    'Meeting':'Meeting space',
+    'Corporate function':'Product launch / event',
+    'Product launch':'Product launch / event',
+    'Gala or awards night':'Product launch / event',
+    'Group accommodation':'Group accommodation',
+    'Corporate retreat':'Corporate retreat',
+    'Retreat or offsite':'Corporate retreat',
+    'Conference or seminar':'Conference venue finding',
+    'Meeting or board session':'Meeting space',
+    'Gala dinner or awards night':'Product launch / event',
+    'Cocktail function or launch':'Product launch / event',
+    'Training or workshop':'Meeting space',
+  };
+  if(type&&serviceMap[type]){
+    [].slice.call(document.querySelectorAll('input[name="Service"]')).forEach(function(box){
+      if(box.value===serviceMap[type]){box.checked=true;box.dispatchEvent(new Event('change',{bubbles:true}));}
+    });
+  }
+  if(accom==='1'){var a=document.getElementById('accom'); if(a){a.value='Yes, some delegates'; a.dispatchEvent(new Event('change',{bubbles:true}));}}
+  var n=document.getElementById('notes');
+  if(n&&(!n.value||window.CVBS_NOTES_GENERATED)&&!p.get('venue')&&!p.get('venues')&&!p.get('filters')){n.value='From the website: '+(type||'event')+(guests?' for about '+guests+' guests':'')+(dest?' in '+dest:'')+(accom==='1'?', accommodation required':'')+'.';window.CVBS_NOTES_GENERATED=true;}
+})();
+</script>
+<script>
+/* Carry the budget calculator's work through. The visitor did the sums on the
+   calculator page; arriving at a blank brief and being asked to type it all
+   again is how that work gets lost. Numbers here are the site's own estimate,
+   never presented as a CVBS quote. */
+(function(){
+  var p=new URLSearchParams(location.search);
+  var note=p.get('calcnote'); if(!note) return;
+  var clean=function(v,n){return v?v.replace(/[<>]/g,'').slice(0,n||1200):'';};
+  var el=function(id){return document.getElementById(id);};
+
+  var n=el('notes');
+  if(n&&(!n.value||window.CVBS_NOTES_GENERATED)){
+    n.value=clean(note);
+    window.CVBS_NOTES_GENERATED=true;
+    n.dispatchEvent(new Event('input',{bubbles:true}));
+    window.CVBS_NOTES_GENERATED=true;
+  }
+
+  var delN=parseInt(clean(p.get('delegates'),8).replace(/[^0-9]/g,''),10), del=el('delegates');
+  if(del&&delN>0&&!del.value){del.value=String(delN);del.dispatchEvent(new Event('input',{bubbles:true}));}
+  var dur=el('duration'), days=parseInt(clean(p.get('days'),4),10);
+  if(dur&&!dur.value&&days){
+    var want=days===1?'1':(days===2?'2':(days>=3?'3':''));
+    [].slice.call(dur.options).some(function(o){
+      if(want&&o.text.indexOf(want)===0){dur.value=o.value;dur.dispatchEvent(new Event('change',{bubbles:true}));return true;}
+      return false;});
+  }
+  if(p.get('accom')==='1'){var a=el('accom'); if(a&&!a.value){a.value='Yes, some delegates';a.dispatchEvent(new Event('change',{bubbles:true}));}}
+
+  var est=clean(p.get('estimate'),40), tb=el('budgetTotal');
+  if(tb&&!tb.value&&est){tb.value=est;tb.dispatchEvent(new Event('input',{bubbles:true}));}
+
+  var subj=document.querySelector('input[name="subject"]');
+  if(subj&&!subj.value) subj.value='Brief from the budget calculator';
+
+  var b=el('offerBanner');
+  if(b&&b.hidden){
+    var pre=el('offerPre'),nm=el('offerName'),post=el('offerPost');
+    if(pre) pre.textContent='You worked this out on our ';
+    if(nm) nm.textContent='budget calculator';
+    if(post) post.textContent=est?': '+est+'. We will come back with real numbers against it.':'. We will come back with real numbers against it.';
+    b.hidden=false; b.style.display='flex';
+  }
+}());
+</script>
+<script id="cvbs-shortlist-intake">
+/* Carry a saved shortlist through from the venue finder.
+   ?venues=Name one, Name two, Name three
+   The names are already CVBS's own, so they are trusted as data but still
+   stripped of angle brackets and length capped before they reach the DOM. */
+(function(){
+  var p=new URLSearchParams(location.search);
+  var raw=p.get('venues'); if(!raw) return;
+  var clean=function(v,n){return v?v.replace(/[<>]/g,'').slice(0,n||600):'';};
+  var list=clean(raw).split(',').map(function(s){return s.trim();}).filter(Boolean).slice(0,12);
+  if(!list.length) return;
+  var el=function(id){return document.getElementById(id);};
+  var dest=clean(p.get('dest'),80), guests=clean(p.get('guests'),8);
+
+  var vf=el('venueField'); if(vf) vf.value=list.join(', ');
+  var subj=document.querySelector('input[name="subject"]');
+  if(subj) subj.value='Shortlist enquiry: '+list.length+' venue'+(list.length===1?'':'s');
+
+  var n=el('notes');
+  if(n&&(!n.value||window.CVBS_NOTES_GENERATED)){
+    n.value='These are the venues we have shortlisted'+(dest?' in '+dest:'')+
+      (guests?' for about '+guests+' people':'')+':\n\n'+
+      list.map(function(v){return '\u2022 '+v;}).join('\n')+
+      '\n\nCould you come back with availability, day delegate rates and what is included at each one?';
+    window.CVBS_NOTES_GENERATED=true;
+    n.dispatchEvent(new Event('input',{bubbles:true}));
+    window.CVBS_NOTES_GENERATED=true;
+  }
+
+  var b=el('offerBanner');
+  if(b){
+    var pre=el('offerPre'),nm=el('offerName'),post=el('offerPost');
+    if(pre) pre.textContent='You have shortlisted ';
+    if(nm) nm.textContent=list.length+' venue'+(list.length===1?'':'s');
+    if(post) post.textContent=': '+list.join(', ')+'. We will take your brief to each of them.';
+    b.hidden=false; b.style.display='flex';
+  }
+}());
+</script>
+<script>
+/* Carry a named venue through from a featured card or a venue index row */
+(function(){
+  var p=new URLSearchParams(location.search);
+  var venue=p.get('venue'); if(!venue) return;
+  var clean=function(v,n){return v?v.replace(/[<>]/g,'').slice(0,n||120):'';};
+  venue=clean(venue);
+  var dest=clean(p.get('dest'),80);
+  var el=function(id){return document.getElementById(id);};
+  var filled=[];
+
+  var subj=document.querySelector('input[name="subject"]');
+  if(subj) subj.value='Venue enquiry: '+venue;
+  var vf=el('venueField'); if(vf) vf.value=venue;
+
+  /* Nothing here overwrites a value the visitor has already entered. */
+  var loc=el('location');
+  if(loc&&dest){
+    if(!loc.value){
+      var norm=function(v){return (v||'').split(',')[0].trim().toLowerCase();};
+      [].slice.call(loc.options).some(function(o){
+        if(!o.value) return false;
+        if(norm(o.value)===norm(dest)){loc.value=o.value;loc.dispatchEvent(new Event('change',{bubbles:true}));return true;}
+        return false;});
+    }
+    if(loc.value&&loc.selectedIndex>-1) filled.push(loc.options[loc.selectedIndex].text);
+  }
+
+  var svc=[].slice.call(document.querySelectorAll('input[name="Service"]'));
+  if(svc.length&&!svc.some(function(b){return b.checked;})){
+    svc.forEach(function(b){
+      if(b.value==='Conference venue finding'){
+        b.checked=true;b.dispatchEvent(new Event('change',{bubbles:true}));filled.push('conference venue finding');
+      }});
+  }
+
+  var n=el('notes');
+  if(n&&(!n.value||window.CVBS_NOTES_GENERATED)){
+    n.value='I would like availability and a rate for '+venue+
+      (dest?', plus any comparable options in '+dest:'')+'.';
+    window.CVBS_NOTES_GENERATED=true;
+    n.dispatchEvent(new Event('input',{bubbles:true}));
+    window.CVBS_NOTES_GENERATED=true;
+  }
+
+  var pre=el('offerPre'),nm=el('offerName'),post=el('offerPost'),hint=el('offerFilled');
+  if(pre) pre.textContent='You are enquiring about ';
+  if(nm) nm.textContent=venue;
+  if(post) post.textContent='. We will include this with your brief.';
+  if(hint&&filled.length){
+    hint.textContent=' We have pre-filled '+
+      (filled.length>1?filled.slice(0,-1).join(', ')+' and '+filled[filled.length-1]:filled[0])+
+      '. Change anything that is not right.';
+  }
+  var ban=el('offerBanner'); if(ban){ban.hidden=false;ban.style.display='flex';}
+})();
+</script>
+<script>
+/* Carry a whole filtered result set through from the venue index */
+(function(){
+  var p=new URLSearchParams(location.search);
+  var f=p.get('filters'); if(!f) return;
+  var clean=function(v,n){return v?v.replace(/[<>]/g,'').slice(0,n||400):'';};
+  f=clean(f);
+  var matched=clean(p.get('matched'));
+  var dest=clean(p.get('dest'),80);
+  var el=function(id){return document.getElementById(id);};
+
+  var subj=document.querySelector('input[name="subject"]');
+  if(subj) subj.value='Venue finder enquiry'+(dest?': '+dest:'');
+  var n=el('notes');
+  if(n&&(!n.value||window.CVBS_NOTES_GENERATED)){
+    n.value='From the '+(dest?dest+' ':'')+'venue finder. I filtered for: '+f+'.'+
+      (matched?' That returned: '+matched+'.':'')+
+      ' Please check availability on my dates and come back with rates.';
+    window.CVBS_NOTES_GENERATED=true;
+    n.dispatchEvent(new Event('input',{bubbles:true}));
+    window.CVBS_NOTES_GENERATED=true;
+  }
+
+  var loc=el('location');
+  var pre=el('offerPre'),nm=el('offerName'),post=el('offerPost'),hint=el('offerFilled');
+  if(pre) pre.textContent='You have sent us your ';
+  if(nm) nm.textContent=(dest?dest+' ':'')+'venue finder filters';
+  if(post) post.textContent='. We will include them with your brief.';
+  if(hint&&loc&&loc.value&&loc.selectedIndex>-1){
+    hint.textContent=' We have pre-filled '+loc.options[loc.selectedIndex].text+'. Change anything that is not right.';
+  }
+  var ban=el('offerBanner'); if(ban){ban.hidden=false;ban.style.display='flex';}
+})();
+</script>
+<script>
+/* 7 Dec 2026: Christmas closure bar. 18 Dec 2026: copy changed to a condensed
+   version of Karen's email closure note (bold, CVBS navy, no image). Switches
+   itself on at midnight Sydney time going into Thu 17 Dec 2026
+   (2026-12-16T13:00Z) and off at midnight Sydney time going into Mon 4 Jan 2027
+   (2027-01-03T13:00Z). Copy approved by Mel. After 4 Jan this block does
+   nothing and can be deleted. Same block is inlined in submit-a-brief.html,
+   which does not load site.js. */
+(function () {
+  'use strict';
+  var now = Date.now();
+  if (now < Date.UTC(2026, 11, 16, 13, 0, 0) || now >= Date.UTC(2027, 0, 3, 13, 0, 0)) return;
+  var doc = document;
+  if (doc.querySelector('.cvbs-notice')) return;
+  var css = doc.createElement('style');
+  css.textContent = '.cvbs-notice{position:relative;z-index:101;background:#0A2C52;color:#fff;text-align:center;' +
+    'font-size:.875rem;font-weight:700;line-height:1.45;padding:.6rem 1.25rem}' +
+    '.cvbs-notice p{margin:0 auto;max-width:62rem;color:#fff}' +
+    '@media (min-width:768px){.cvbs-notice p{text-wrap:balance}}' +
+    '@media print{.cvbs-notice{display:none}}';
+  doc.head.appendChild(css);
+  var bar = doc.createElement('div');
+  bar.className = 'cvbs-notice';
+  bar.setAttribute('role', 'note');
+  bar.innerHTML = '<p>We\u2019re taking a short break from 23 December to 4\u00a0January. ' +
+    'We\u2019re still checking email and voicemail, so reach out anytime.</p>';
+  var head = doc.querySelector('header.site-header, nav.site-nav');
+  var skip = doc.querySelector('body > a.skip');
+  doc.body.insertBefore(bar, head && head.parentNode === doc.body ? head : (skip ? skip.nextSibling : doc.body.firstChild));
+  if (!head) return;
+  var menu = doc.querySelector('.mobile-menu');
+  var fixed = window.getComputedStyle(head).position === 'fixed';
+  var moveMenu = !!menu && window.getComputedStyle(menu).top !== '0px';
+  var place = function () {
+    var y = window.scrollY || 0;
+    if (fixed) head.style.top = Math.max(0, bar.offsetHeight - y) + 'px';
+    if (moveMenu) menu.style.top = Math.max(0, head.getBoundingClientRect().bottom) + 'px';
+  };
+  place();
+  window.addEventListener('scroll', place, { passive: true });
+  window.addEventListener('resize', place);
+  var t = doc.querySelector('.nav-toggle');
+  if (t) t.addEventListener('click', place);
+})();
+</script>
+</body>
+</html>
